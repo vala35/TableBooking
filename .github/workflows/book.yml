@@ -7,8 +7,8 @@ on:
     types: [book-now]
   # Optional backup: GitHub's own scheduler (can be late or skipped; cron-job.org is primary).
   # Fires at two UTC times for EDT/EST; the run outside the window just exits.
-  schedule:
-    - cron: '25 4,5 * * 2,4'
+  #schedule:
+    #- cron: '25 4,5 * * 2,4'
   workflow_dispatch:
     inputs:
       dry_run:
